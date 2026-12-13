@@ -1,9 +1,32 @@
 # movielens-recsys
 
+[![CI](https://github.com/shilpa-angadi/movielens-recsys/actions/workflows/ci.yml/badge.svg)](https://github.com/shilpa-angadi/movielens-recsys/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A top-N movie recommender on the **real MovieLens 100K** dataset, built baseline-first
 and measured out-of-sample. A non-personalised popularity baseline comes first; two
 personalised models (item-item collaborative filtering and truncated-SVD matrix
 factorisation) have to beat it on a held-out ranking test, or CI fails.
+
+## Demo
+
+<img src="assets/demo.svg" alt="movielens-recsys demo" width="720">
+
+```console
+$ uv run mlens recommend 0 --k 10
+ 1. Close Shave, A (1995)
+ 2. Hamlet (1996)
+ 3. Like Water For Chocolate (Como agua para chocolate) (1992)
+ 4. Rear Window (1954)
+ 5. Abyss, The (1989)
+ 6. M*A*S*H (1970)
+ 7. Killing Fields, The (1984)
+ 8. City of Lost Children, The (1995)
+ 9. In the Name of the Father (1993)
+10. Rosencrantz and Guildenstern Are Dead (1990)
+```
+
+Top-10 titles for user 0 from the matrix-factorisation model, trained on real MovieLens 100K.
+
 
 ## The data
 
